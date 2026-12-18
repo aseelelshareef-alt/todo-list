@@ -1,0 +1,142 @@
+body {
+    background-color: #13131f;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 600px;
+    margin: 40px auto;
+}
+
+h1 {
+    color: #f5b700;
+    font-size: 36px;
+    margin-bottom: 5px;
+}
+
+.sub {
+    color: #888;
+    font-size: 14px;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+.input-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+#taskInput {
+    flex: 1;
+    background-color: #1c1c2e;
+    border: 1px solid #333;
+    border-radius: 10px;
+    padding: 12px 15px;
+    color: white;
+    font-size: 15px;
+    outline: none;
+}
+
+#addBtn {
+    background-color: #f5b700;
+    color: black;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 25px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.filters {
+    display: flex;
+    gap: 8px;
+}
+
+.filter {
+    background-color: #1c1c2e;
+    color: #ccc;
+    border: 1px solid #333;
+    border-radius: 8px;
+    padding: 6px 15px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.filter.active {
+    border-color: #f5b700;
+    color: #f5b700;
+}
+
+.clear-btn {
+    background-color: #3d1e26;
+    color: #ff5c5c;
+    border: 1px solid #5c2834;
+    border-radius: 8px;
+    padding: 6px 15px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+li {
+    background-color: #1c1c2e;
+    border: 1px solid #2c2c3e;
+    border-radius: 10px;
+    padding: 12px 15px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+li.done span {
+    text-decoration: line-through;
+    color: #777;
+}
+
+.del-btn {
+    background: none;
+    border: none;
+    color: #ff5c5c;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.empty {
+    color: #666;
+    margin: 40px 0;
+}
+
+.check-icon {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.footer-count {
+    color: #888;
+    font-size: 13px;
+    margin-top: 30px;
+}
+
+#count {
+    color: #f5b700;
+    font-weight: bold;
+}
